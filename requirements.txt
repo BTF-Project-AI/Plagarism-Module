@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+PyPDF2
+sentence-transformers
+scikit-learn
+tqdm
+numpy

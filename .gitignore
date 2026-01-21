@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+aipl/
+.venv/
+
+# Model / data files
+*.pkl
+*.pt
+*.bin
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
